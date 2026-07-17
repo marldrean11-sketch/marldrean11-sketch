@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**marldrean11-sketch/marldrean11-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Marl Drean.
 
-Here are some ideas to get you started:
+🎓 4th Year Computer Science Student
+📍 Philippines
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- 💻 Learning Web Development
+- 🤖 Learning Artificial Intelligence
+- 🌱 Currently studying YOLO and Computer Vision
+- 🚀 Building real-world projects
+
+## Technologies
+
+- Python
+- HTML
+- CSS
+- JavaScript
+- Git
+- GitHub
+- OpenCV
+- YOLOv8
+
+## Current Projects
+
+🔹 AI Security Camera
+
+- Person Detection
+- Dataset Collection
+- YOLO Training
+
+🔹 Personal Portfolio
+
+- Responsive Website
+- HTML
+- CSS
+- JavaScript
+
+## Connect
+
+GitHub:
+https://github.com/marldrean11-sketch
+
+LinkedIn:
+(:))
+
+Portfolio:
+(:))
